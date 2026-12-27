@@ -101,6 +101,7 @@ Other tasks: `mise run build` (Next.js export embedded in `go_binary`), `mise ru
 
 ### Electrobun
 Electrobun is the desktop application that launches the go_binary executable and opens the user interface
+- Pinned to 2.0.8 although it is newer than the usual 6-12 month rule: 1.x builds are killed by macOS 26+ (bad CLI signature), and 2.0.8 can ship an app that opens from the DMG
 - `cd electrobun && bun start`
 
 ## Support

@@ -10,6 +10,7 @@ export default {
     exitOnLastWindowClosed: false,
   },
   build: {
+    mainProcess: "bun",
     bun: {
       entrypoint: "src/bun/index.ts",
     },
@@ -20,6 +21,8 @@ export default {
       "src/mainview/icon.png": "views/mainview/icon.png",
     },
     mac: {
+      // ship the app unpacked, the self-extractor crashes when opened from the dmg
+      bundleMode: "expanded",
       bundleCEF: false,
       icons: "../assets/app.iconset",
     },
