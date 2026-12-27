@@ -9,6 +9,6 @@
     "build": "electrobun build --env=stable"
   },
   "dependencies": {
-    "electrobun": "latest"
+    "electrobun": "^1.18.1"
   }
 }
