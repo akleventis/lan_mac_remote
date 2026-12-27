@@ -4,7 +4,7 @@ export default {
   app: {
     name: "Mac Remote",
     identifier: "com.alexleventis.macremote",
-    version: "2.0.0",
+    version: "2.1.0",
   },
   runtime: {
     exitOnLastWindowClosed: false,
