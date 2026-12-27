@@ -106,7 +106,7 @@ Electrobun is the desktop application that launches the go_binary executable and
 
 ### Signing
 `build_dmg.sh` signs the app with a free self-signed certificate, `Mac Remote Self-Signed`. macOS then keeps the Accessibility and Automation permissions when a new build replaces an old one. It doesn't remove the Gatekeeper warning above.
-- The certificate is in 1Password (**Dev** vault, same name). On a new Mac, import the `.p12` into the login keychain
+- Keep a `.p12` backup of it in 1Password (**Personal** vault, same name). On a new Mac, import that into the login keychain
 - Without it the build still works, but permissions must be granted again after each install
 
 ## Support
