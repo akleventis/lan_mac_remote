@@ -1,4 +1,4 @@
-import { BrowserWindow, app, ApplicationMenu, Utils } from "electrobun/bun";
+import { BrowserWindow, app, ApplicationMenu, Utils } from "electrobun/main";
 import { networkInterfaces } from "node:os";
 import { join } from "node:path";
 import { existsSync } from "node:fs";
@@ -29,7 +29,7 @@ async function loadWindowHTML(serverURL: string, isPublicNetwork: boolean): Prom
     .replace("__IS_PUBLIC_NETWORK__", JSON.stringify(isPublicNetwork));
 }
 
-let goServer: ReturnType<typeof Bun.spawn> | null = null;
+let goServer: Bun.Subprocess<"ignore", "pipe", "pipe"> | null = null;
 
 function killGoServer() {
   if (goServer) {
