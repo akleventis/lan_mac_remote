@@ -104,5 +104,10 @@ Electrobun is the desktop application that launches the go_binary executable and
 - Pinned to 2.0.8 although it is newer than the usual 6-12 month rule: 1.x builds are killed by macOS 26+ (bad CLI signature), and 2.0.8 can ship an app that opens from the DMG
 - `cd electrobun && bun start`
 
+### Signing
+`build_dmg.sh` signs the app with a free self-signed certificate, `Mac Remote Self-Signed`. macOS then keeps the Accessibility and Automation permissions when a new build replaces an old one. It doesn't remove the Gatekeeper warning above.
+- The certificate is in 1Password (**Dev** vault, same name). On a new Mac, import the `.p12` into the login keychain
+- Without it the build still works, but permissions must be granted again after each install
+
 ## Support
 - For support, please [open an issue](https://github.com/akleventis/lan_mac_remote/issues) 
