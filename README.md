@@ -77,7 +77,6 @@ Runtimes (Node 24, Go 1.26, Bun 1.3) are pinned in `mise.toml`.
 
 ```bash
 git clone https://github.com/akleventis/lan_mac_remote.git && cd lan_mac_remote
-brew install qrencode   # QR code for the dev landing page
 mise install            # runtimes
 mise run setup          # secret-scanning hook + client, electrobun and Go dependencies
 mise run dev            # Go server + Next.js dev server on the local network

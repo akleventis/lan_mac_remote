@@ -32,7 +32,7 @@ run = "go test ./..."
 [tasks.lint]
 description = "gofmt, go vet and a TypeScript check of the client"
 run = [
-  "test -z \"$(gofmt -l server)\" || { gofmt -l server; exit 1; }",
+  "test -z \"$(gofmt -l server cmd)\" || { gofmt -l server cmd; exit 1; }",
   "go vet ./...",
   "cd client && npx tsc --noEmit",
 ]

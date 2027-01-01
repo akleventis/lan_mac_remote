@@ -38,11 +38,7 @@ GO_PID=$!
 echo "Go process PID: $GO_PID"
 
 # generate QR code
-if command -v qrencode >/dev/null 2>&1; then
-  qrencode -t UTF8 -m 0 "http://$LOCAL_IP:5001"
-else
-  echo "Warning: qrencode not installed. Install it to generate QR codes."
-fi
+go run ./cmd/qr "http://$LOCAL_IP:5001"
 
 # clean exit
 trap "echo 'Stopping processes...'; kill -TERM $GO_PID; wait; exit" SIGINT SIGTERM

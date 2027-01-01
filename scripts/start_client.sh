@@ -25,11 +25,7 @@ QR_URL="http://$LOCAL_IP:3000"
 echo "Lan Remote URL: $QR_URL"
 
 # generate QR code
-if command -v qrencode >/dev/null 2>&1; then
-  qrencode -t UTF8 -m 0 "$QR_URL"
-else
-  echo "Warning: qrencode not installed. Install it to generate QR codes."
-fi
+go run ../cmd/qr "$QR_URL"
 
 # process information
 echo "Expo process PID: $EXPO_PID"
